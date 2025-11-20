@@ -1,0 +1,15 @@
+{
+  "displayName": "Neon",
+  "filterType": "color",
+  "description": "Neon color grading filter",
+  "id": "neon",
+  "version": "1.0.0",
+  "tags": [
+    "color",
+    "lut",
+    "grading"
+  ],
+  "author": "Nosmai Team",
+  "minSDKVersion": "2.0.0",
+  "created": "2025-01-16T00:00:00.000Z"
+}
